@@ -3,7 +3,7 @@
 **1. Install Required Tools**
 Make sure these are installed:
 
-Tool	Download Link
+Tools	Download Link 
 
 Minikube -	https://minikube.sigs.k8s.io/docs/start/
 
